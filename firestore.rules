@@ -5,7 +5,7 @@ service cloud.firestore {
     function isAdmin() {
       return request.auth != null
         && request.auth.token.email_verified == true
-        && request.auth.token.email in ['GANTI_EMAIL_ADMIN@gmail.com'];
+        && request.auth.token.email in ['fairuzriza03@gmail.com'];
     }
     // Status kursi: publik (tanpa data pribadi)
     match /seats/{id} {
